@@ -1,0 +1,82 @@
+Stationary Management System - User Guide
+Overview
+This is a simple console-based application to manage stationary products. It allows you to:
+
+Add new products
+View all products
+Update product details
+Generate a bill with GST
+Make payment using different methods
+
+
+Main Menu Options
+When you run the program, you will see:
+=============================
+ Stationary Management System
+=============================
+1. Add Product
+2. View Products
+3. Update Product details
+4. Generate Bill
+0. Exit
+Enter your choice:
+
+Option 1: Add Product
+
+Enter Product ID (integer)
+Enter Product Name (string)
+Enter Price (double)
+Enter Quantity (integer)
+The product will be added to the system.
+
+
+Option 2: View Products
+
+Displays all products in the format:
+
+ID    Name    Price    Qty
+
+
+If no products exist, it shows: No products available.
+
+
+Option 3: Update Product
+
+Enter Product ID to update.
+Choose what to update:
+
+1 → Name
+2 → Price
+3 → Quantity
+
+
+Enter the new value.
+If ID not found, it shows: Product with given ID not found!
+
+
+Option 4: Generate Bill
+
+Displays all products with total price per item.
+Calculates:
+
+Subtotal
+GST (18%)
+Total Payable
+
+
+Asks if you want to proceed with payment (y/n).
+If yes, moves to Payment Method.
+
+
+Payment Method
+Choose:
+
+1 → UPI (Enter UPI ID & Password)
+2 → Debit Card (Enter Card Number & CVV)
+3 → Credit Card (Enter Card Number & CVV)
+Displays: Payment Successful! and amount paid.
+
+
+Exit
+
+Enter 0 to exit the system.
